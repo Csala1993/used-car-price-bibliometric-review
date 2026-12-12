@@ -1,0 +1,49 @@
+---
+title: "Predicting Used Car Prices Using Machine Learning"
+subtitle: "A bibliometric study and reproducibility companion"
+author: "Sebastian Csala"
+---
+
+The study maps research on machine learning for used car price prediction. The bibliometric corpus contains 73 publications, of which 61 came from Scopus and 12 were added from IEEE Xplore. The search covered 2016–2024 and the retained publications span 2017–2024.
+
+## Main findings
+
+- Publication activity peaked in 2023 with 28 records. The years 2022–2024 account for 64 of the 73 publications.
+- The bibliometric findings support examining linear regression, random forest, and gradient boosting in the next stage of the literature review.
+- The study prioritized 18 publications for full-text examination and retained the entire corpus for the bibliometric analysis.
+
+![Annual scientific production from 2016 to 2024. The highest count is 28 publications in 2023.](annual-production.png "Annual scientific production"){fig-alt="Bar chart showing annual publication counts of 0, 1, 2, 1, 0, 5, 18, 28, and 18 from 2016 to 2024."}
+
+| Indicator | Value |
+|---|---:|
+| Retained publications | 73 |
+| Publication sources | 65 |
+| Distinct author labels | 291 |
+| Distinct institutions | 109 |
+| Distinct author keywords | 135 |
+| Distinct indexed keywords | 346 |
+| Recorded citations | 738 |
+| Publications with a citation count | 71 |
+| Publications with cited references | 61 |
+
+Source for the indicators is Table V of the manuscript and the archived author-corrected corpus.
+
+## Conceptual structure
+
+The 29-node Walktrap keyword network contains two clusters of 15 and 14 terms. Machine learning leads the general prediction cluster and random forest leads the algorithm-oriented cluster. The 10-theme Walktrap map places random forest, linear regression, and XGBoost in the theme with the highest Callon centrality. The three-period thematic evolution spans 2017–2022, 2023, and 2024. The exploratory MDS analysis retained 47 terms in three groups.
+
+## Intellectual structure
+
+Cited references were available for 61 of the 73 documents. The selected Louvain co-citation network comprises 29 labelled nodes in four clusters of 10, eight, six, and five. Some labels are variants of the same reference. The complementary historiograph retained ten publications in one cluster.
+
+## Social structure
+
+The institution network represents 70 institutions in 24 clusters. The country network represents eight countries in three clusters. The six international collaboration pairs each occurred once among the indexed affiliations, which limits conclusions about collaboration beyond the study corpus.
+
+## Reading priorities
+
+The synthesis assigned 18 publications high priority, 40 medium priority, and 15 low priority. Metadata mentions of at least one target algorithm family were detected in 60 publications. Vehicle characteristics were detected in 29 publications. The priority scores guide full-text reading.
+
+## Interpretation
+
+The study uses publication records, keywords, citation counts, and collaboration patterns to describe the corpus. Comparative model performance and individual vehicle feature importance require full-text evidence and comparisons across datasets and experimental conditions. Cited references were available for the Scopus subset.

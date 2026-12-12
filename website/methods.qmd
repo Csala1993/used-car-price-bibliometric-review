@@ -1,0 +1,73 @@
+---
+title: "Methods and Search"
+---
+
+## Database queries
+
+The expressions below are transcribed from Section II-B of the manuscript. The earliest Scopus export identified in the project is associated with an October 11, 2026 search note. It contains 117 records, including 33 published in 2025. The October note proposes a query through 2025. The literal expression used for that retrieval remains unconfirmed because the saved Scopus search history has not been recovered.
+
+### Scopus
+
+The manuscript reports the expression corresponding to the final eligibility restrictions.
+
+```text
+TITLE-ABS-KEY(
+  ("used car" OR "used cars" OR "used vehicle" OR "second-hand car" OR "pre-owned car")
+  AND ("price prediction" OR "price estimation" OR "resale value")
+  AND ("machine learning" OR regression)
+)
+AND PUBYEAR > 2015
+AND PUBYEAR < 2025
+AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(ch))
+AND LANGUAGE(english)
+```
+
+The candidate expression in the October plain-text note uses `PUBYEAR < 2026` and quotes `"regression"`. It uses the same concept groups, document types, and language filter shown above. A separate October note writes `"user vehicle"` where the plain-text note uses `"used vehicle"`. These notes describe the search associated with the 117-row export. They preserve two variants and leave the literal executed expression unresolved.
+
+### IEEE Xplore
+
+The manuscript describes a Command Search followed by filtering to 2016–2024.
+
+```text
+(
+  ("All Metadata":"used car" OR "All Metadata":"used cars" OR
+   "All Metadata":"used vehicle" OR "All Metadata":"second-hand car" OR
+   "All Metadata":"pre-owned car")
+  AND ("All Metadata":"price prediction" OR "All Metadata":"price estimation" OR
+       "All Metadata":"resale value")
+  AND ("All Metadata":"machine learning" OR "All Metadata":"regression")
+)
+```
+
+## Corpus selection
+
+These are the manuscript's Table II counts. The archived Scopus datasets contain 117 initial records, 84 records within the year range, and 61 retained records. The IEEE Xplore export contains 92 records, of which 54 fall within the year range. The archived matching, screening, and integration summaries corroborate the remaining IEEE Xplore counts.
+
+The table follows identification, screening, and inclusion in the bibliometric corpus. Full-text eligibility for the subsequent literature review was pending, so the counts stop at bibliometric inclusion.
+
+| Selection stage | Scopus | IEEE Xplore |
+|---|---:|---:|
+| Initial records | 117 | 92 |
+| Excluded by publication year | 33 | 38 |
+| Records after temporal filtering | 84 | 54 |
+| Matches to records retained in Scopus | — | 30 |
+| Matches to records previously excluded from Scopus | — | 11 |
+| Candidates for relevance screening | 84 | 13 |
+| Excluded during relevance screening | 23 | 1 |
+| Publications contributed to the corpus | 61 | 12 |
+
+Screening used titles and abstracts with support from ASReview. OpenRefine supported metadata inspection and eligibility documentation. IEEE Xplore matches were identified using normalized DOI values and titles. The 11 matches to previously excluded Scopus records kept their earlier status. The resulting 73 publications form the bibliometric corpus. Full-text eligibility assessment was still in progress at the stage reported in the paper.
+
+Within the 84 year-eligible Scopus records, the archived ASReview state has 65 positive labels and 19 negative labels. Four of the positives are absent from the archived OpenRefine input. The retained set of 61 records is confirmed by exact identifier matching. The reason for the absence of the four records remains undocumented in the recovered archives. The 13 IEEE Xplore decisions match the archived ASReview state by DOI.
+
+## Metadata and analysis
+
+The original R workflow converted Scopus records with `bibliometrix::convert2df()` and mapped IEEE Xplore fields to the bibliometrix schema. An IEEE Xplore BibTeX export supported author metadata preparation. The workflow recorded data provenance, standardized authors, institutions and sources, and applied a thesaurus to author keywords. Archived summaries show a reduction from 192 to 135 distinct author keywords after normalization.
+
+The study combined quantitative indicators with conceptual, intellectual, and social science mapping. Those results informed the prioritized reading list for full-text review.
+
+## Reproducibility checks
+
+The R replay reproduced the author-corrected corpus exactly. Direct R checks matched 29 keyword network nodes, 10 thematic clusters, all 73 document assignments, 47 MDS terms, and 15 thematic transitions.
+
+Separate checks matched the 8 country and 70 institution collaboration nodes and their indicators, the six international pairs, and the ten historiograph records and their citation counts. For co-citation, the 29 nodes, four clusters, and betweenness matched. Closeness and PageRank retained small numerical differences. The synthesis replay used the archived mapping exports.
