@@ -6,8 +6,6 @@ author: "Sebastian Csala"
 
 The study maps research on machine learning for used car price prediction. The bibliometric corpus contains 73 publications, of which 61 came from Scopus and 12 were added from IEEE Xplore. The search covered 2016–2024 and the retained publications span 2017–2024.
 
-![Graphical abstract of the study.](figures/graphical-abstract.png){fig-alt="Two databases yielded a corpus of 73 publications. Of these, 64 appeared in 2022–2024 and 18 were flagged as high priority for full-text review. Linear regression, random forest, and gradient boosting featured prominently."}
-
 ## Main findings
 
 - Publication activity peaked in 2023 with 28 records. The years 2022–2024 account for 64 of the 73 publications.
@@ -32,7 +30,7 @@ Source for the indicators is Table V of the manuscript and the archived author-c
 
 ## Conceptual structure
 
-The 29-node Walktrap keyword network contains two clusters of 15 and 14 terms. Machine learning leads the general prediction cluster and random forest leads the algorithm-oriented cluster. The 10-theme Walktrap map places random forest, linear regression, and XGBoost in the theme with the highest Callon centrality. The three-period thematic evolution spans 2017–2022, 2023, and 2024. The exploratory MDS analysis retained 47 terms in three groups.
+The 29-node Walktrap keyword network contains two clusters of 15 and 14 terms. Machine learning leads the general prediction cluster and random forest leads the algorithm-oriented cluster. The 10-theme Walktrap map places random forest, linear regression, and XGBoost in the theme with the highest Callon centrality. The website's thematic evolution figure compares 2017–2022 with 2023–2024. The exploratory MDS analysis retained 47 terms in three groups.
 
 ## Intellectual structure
 

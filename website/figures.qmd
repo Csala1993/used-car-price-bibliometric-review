@@ -3,7 +3,7 @@ title: "Figures from the Manuscript"
 lightbox: true
 ---
 
-These figures summarize the bibliometric results. Select a figure to enlarge it. The numbers in the captions refer to the manuscript.
+These figures summarize the bibliometric results. Select a figure to enlarge it. The captions refer to the manuscript figures. The thematic evolution diagram is a new two-period analysis for the website.
 
 ## Quantitative analysis
 
@@ -21,7 +21,7 @@ These figures summarize the bibliometric results. Select a figure to enlarge it.
 
 ![**Figure 7. Thematic map.** Themes are positioned by Callon centrality and density, with random forest, linear regression, and XGBoost in a motor theme.](figures/thematic-map.png){fig-alt="Quadrant chart plotting author keyword themes by centrality and density."}
 
-![**Figure 8. Thematic evolution.** Links show shared keywords across 2017–2022, 2023, and 2024.](figures/thematic-evolution.png){fig-alt="Flow diagram linking thematic clusters across three publication periods."}
+![**Thematic evolution.** Two-period analysis for the website, based on the approach used in manuscript Figure 8. Links connect themes with shared author keywords. Width represents lineage strength.](figures/thematic-evolution.png){fig-alt="Sankey diagram showing eight links between themes from 2017–2022 and 2023–2024. Machine learning and linear regression connect to themes of the same name across both periods."}
 
 ## Intellectual structure
 
