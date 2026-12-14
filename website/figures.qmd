@@ -1,0 +1,34 @@
+---
+title: "Figures from the Manuscript"
+lightbox: true
+---
+
+These figures summarize the bibliometric results. Select a figure to enlarge it. The numbers in the captions refer to the manuscript.
+
+## Quantitative analysis
+
+![**Figure 2. Annual scientific production.** Publication activity peaked at 28 papers in 2023.](annual-production.png){fig-alt="The annual counts for 2016–2024 are 0, 1, 2, 1, 0, 5, 18, 28, and 18."}
+
+![**Figure 3. Most globally cited documents.** The ten highest citation counts are shown by source database.](figures/most-cited-documents.png){fig-alt="Horizontal bars show the ten most cited documents. Gegic et al. 2019 leads with 118 citations."}
+
+![**Figure 4. Most frequent normalized author keywords.** Machine learning and random forest lead the frequency ranking.](figures/author-keywords.png){fig-alt="Horizontal bars rank author keywords occurring in at least four publications."}
+
+![**Figure 5. Temporal distribution of selected algorithm keywords.** Grey cells indicate unavailable keyword data.](figures/algorithm-keywords-over-time.png){fig-alt="Heatmap showing how frequently selected algorithm keywords occur by publication year."}
+
+## Conceptual structure
+
+![**Figure 6. Author keyword co-occurrence.** Walktrap clustering separates 29 terms into two groups led by machine learning and random forest.](figures/keyword-cooccurrence.png){fig-alt="Two clusters of author keywords connected by co-occurrence links."}
+
+![**Figure 7. Thematic map.** Themes are positioned by Callon centrality and density, with random forest, linear regression, and XGBoost in a motor theme.](figures/thematic-map.png){fig-alt="Quadrant chart plotting author keyword themes by centrality and density."}
+
+![**Figure 8. Thematic evolution.** Links show shared keywords across 2017–2022, 2023, and 2024.](figures/thematic-evolution.png){fig-alt="Flow diagram linking thematic clusters across three publication periods."}
+
+## Intellectual structure
+
+![**Figure 9. Co-citation network.** The Louvain network contains 29 labelled nodes in four clusters.](figures/cocitation.png){fig-alt="Network diagram with four clusters of references that are cited together."}
+
+Cited references were available for 61 of the 73 publications. Some node labels represent variants of the same reference.
+
+## Social structure
+
+![**Figure 10. International collaboration.** The six country pairs each occurred once among indexed affiliations.](figures/international-collaboration.png){fig-alt="World map showing scientific activity by country and links for international collaboration."}

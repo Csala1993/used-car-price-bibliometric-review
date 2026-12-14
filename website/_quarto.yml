@@ -7,6 +7,8 @@ website:
     left:
       - href: index.qmd
         text: Findings
+      - href: figures.qmd
+        text: Figures
       - href: methods.qmd
         text: Methods and search
 
